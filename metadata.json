@@ -1,0 +1,5 @@
+{
+  "name": "Academic Marks Generator",
+  "description": "A rule-bound academic marks generation engine for MID-1 and MID-2 exams with strict threshold constraints and Excel export.",
+  "requestFramePermissions": []
+}
